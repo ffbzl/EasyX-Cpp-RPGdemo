@@ -1,0 +1,153 @@
+# Project: RPGdemo01
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+RES      = RPGdemo01_private.res
+OBJ      = main.o ResClass.o AIStuff.o drawFuncs.o ButtonClass.o btnSub.o StateMach.o msgFuncs.o PlayerClass.o keysTrackClass.o MapClass.o PairClass.o PicManagerClass.o MapManagerClass.o AnimationClass.o ExtraMenuClass.o BookMenuClass.o DiaMenuClass.o HintMenuClass.o ExMenuManagerClass.o mapFuncs.o PauseMenuClass.o FightMenuClass.o EnemyClass.o RandomerClass.o SlotClass.o SkillClass.o BelongingsClass.o BuffClass.o FightStatus.o EnemySlot.o TestEnemy.o EnemySet.o Chatter.o ItemManagerClass.o Roamer.o NormalRabbit.o AudioManagerClass.o Archer.o Guard.o Cadet.o $(RES)
+LINKOBJ  = main.o ResClass.o AIStuff.o drawFuncs.o ButtonClass.o btnSub.o StateMach.o msgFuncs.o PlayerClass.o keysTrackClass.o MapClass.o PairClass.o PicManagerClass.o MapManagerClass.o AnimationClass.o ExtraMenuClass.o BookMenuClass.o DiaMenuClass.o HintMenuClass.o ExMenuManagerClass.o mapFuncs.o PauseMenuClass.o FightMenuClass.o EnemyClass.o RandomerClass.o SlotClass.o SkillClass.o BelongingsClass.o BuffClass.o FightStatus.o EnemySlot.o TestEnemy.o EnemySet.o Chatter.o ItemManagerClass.o Roamer.o NormalRabbit.o AudioManagerClass.o Archer.o Guard.o Cadet.o $(RES)
+LIBS     = -L"F:/dev/Dev-Cpp/MinGW64/lib" -L"F:/dev/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -g3 -leasyx -lmsimg32 -lwinmm -g3
+INCS     = -I"F:/dev/Dev-Cpp/MinGW64/include" -I"F:/dev/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"F:/dev/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
+CXXINCS  = -I"F:/dev/Dev-Cpp/MinGW64/include" -I"F:/dev/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"F:/dev/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"F:/dev/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
+BIN      = RPGdemo01.exe
+CXXFLAGS = $(CXXINCS) -std=c++11 -g3 -D_MBCS
+CFLAGS   = $(INCS) -std=c++11 -g3 -D_MBCS
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+main.o: main.cpp
+	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
+
+ResClass.o: ResClass.cpp
+	$(CPP) -c ResClass.cpp -o ResClass.o $(CXXFLAGS)
+
+AIStuff.o: AIStuff.cpp
+	$(CPP) -c AIStuff.cpp -o AIStuff.o $(CXXFLAGS)
+
+drawFuncs.o: drawFuncs.cpp
+	$(CPP) -c drawFuncs.cpp -o drawFuncs.o $(CXXFLAGS)
+
+ButtonClass.o: ButtonClass.cpp
+	$(CPP) -c ButtonClass.cpp -o ButtonClass.o $(CXXFLAGS)
+
+btnSub.o: btnSub.cpp
+	$(CPP) -c btnSub.cpp -o btnSub.o $(CXXFLAGS)
+
+StateMach.o: StateMach.cpp
+	$(CPP) -c StateMach.cpp -o StateMach.o $(CXXFLAGS)
+
+msgFuncs.o: msgFuncs.cpp
+	$(CPP) -c msgFuncs.cpp -o msgFuncs.o $(CXXFLAGS)
+
+PlayerClass.o: PlayerClass.cpp
+	$(CPP) -c PlayerClass.cpp -o PlayerClass.o $(CXXFLAGS)
+
+keysTrackClass.o: keysTrackClass.cpp
+	$(CPP) -c keysTrackClass.cpp -o keysTrackClass.o $(CXXFLAGS)
+
+MapClass.o: MapClass.cpp
+	$(CPP) -c MapClass.cpp -o MapClass.o $(CXXFLAGS)
+
+PairClass.o: PairClass.cpp
+	$(CPP) -c PairClass.cpp -o PairClass.o $(CXXFLAGS)
+
+PicManagerClass.o: PicManagerClass.cpp
+	$(CPP) -c PicManagerClass.cpp -o PicManagerClass.o $(CXXFLAGS)
+
+MapManagerClass.o: MapManagerClass.cpp
+	$(CPP) -c MapManagerClass.cpp -o MapManagerClass.o $(CXXFLAGS)
+
+AnimationClass.o: AnimationClass.cpp
+	$(CPP) -c AnimationClass.cpp -o AnimationClass.o $(CXXFLAGS)
+
+ExtraMenuClass.o: ExtraMenuClass.cpp
+	$(CPP) -c ExtraMenuClass.cpp -o ExtraMenuClass.o $(CXXFLAGS)
+
+BookMenuClass.o: BookMenuClass.cpp
+	$(CPP) -c BookMenuClass.cpp -o BookMenuClass.o $(CXXFLAGS)
+
+DiaMenuClass.o: DiaMenuClass.cpp
+	$(CPP) -c DiaMenuClass.cpp -o DiaMenuClass.o $(CXXFLAGS)
+
+HintMenuClass.o: HintMenuClass.cpp
+	$(CPP) -c HintMenuClass.cpp -o HintMenuClass.o $(CXXFLAGS)
+
+ExMenuManagerClass.o: ExMenuManagerClass.cpp
+	$(CPP) -c ExMenuManagerClass.cpp -o ExMenuManagerClass.o $(CXXFLAGS)
+
+mapFuncs.o: mapFuncs.cpp
+	$(CPP) -c mapFuncs.cpp -o mapFuncs.o $(CXXFLAGS)
+
+PauseMenuClass.o: PauseMenuClass.cpp
+	$(CPP) -c PauseMenuClass.cpp -o PauseMenuClass.o $(CXXFLAGS)
+
+FightMenuClass.o: FightMenuClass.cpp
+	$(CPP) -c FightMenuClass.cpp -o FightMenuClass.o $(CXXFLAGS)
+
+EnemyClass.o: EnemyClass.cpp
+	$(CPP) -c EnemyClass.cpp -o EnemyClass.o $(CXXFLAGS)
+
+RandomerClass.o: RandomerClass.cpp
+	$(CPP) -c RandomerClass.cpp -o RandomerClass.o $(CXXFLAGS)
+
+SlotClass.o: SlotClass.cpp
+	$(CPP) -c SlotClass.cpp -o SlotClass.o $(CXXFLAGS)
+
+SkillClass.o: SkillClass.cpp
+	$(CPP) -c SkillClass.cpp -o SkillClass.o $(CXXFLAGS)
+
+BelongingsClass.o: BelongingsClass.cpp
+	$(CPP) -c BelongingsClass.cpp -o BelongingsClass.o $(CXXFLAGS)
+
+BuffClass.o: BuffClass.cpp
+	$(CPP) -c BuffClass.cpp -o BuffClass.o $(CXXFLAGS)
+
+FightStatus.o: FightStatus.cpp
+	$(CPP) -c FightStatus.cpp -o FightStatus.o $(CXXFLAGS)
+
+EnemySlot.o: EnemySlot.cpp
+	$(CPP) -c EnemySlot.cpp -o EnemySlot.o $(CXXFLAGS)
+
+TestEnemy.o: TestEnemy.cpp
+	$(CPP) -c TestEnemy.cpp -o TestEnemy.o $(CXXFLAGS)
+
+EnemySet.o: EnemySet.cpp
+	$(CPP) -c EnemySet.cpp -o EnemySet.o $(CXXFLAGS)
+
+Chatter.o: Chatter.cpp
+	$(CPP) -c Chatter.cpp -o Chatter.o $(CXXFLAGS)
+
+ItemManagerClass.o: ItemManagerClass.cpp
+	$(CPP) -c ItemManagerClass.cpp -o ItemManagerClass.o $(CXXFLAGS)
+
+Roamer.o: Roamer.cpp
+	$(CPP) -c Roamer.cpp -o Roamer.o $(CXXFLAGS)
+
+NormalRabbit.o: NormalRabbit.cpp
+	$(CPP) -c NormalRabbit.cpp -o NormalRabbit.o $(CXXFLAGS)
+
+AudioManagerClass.o: AudioManagerClass.cpp
+	$(CPP) -c AudioManagerClass.cpp -o AudioManagerClass.o $(CXXFLAGS)
+
+Archer.o: Archer.cpp
+	$(CPP) -c Archer.cpp -o Archer.o $(CXXFLAGS)
+
+Guard.o: Guard.cpp
+	$(CPP) -c Guard.cpp -o Guard.o $(CXXFLAGS)
+
+Cadet.o: Cadet.cpp
+	$(CPP) -c Cadet.cpp -o Cadet.o $(CXXFLAGS)
+
+RPGdemo01_private.res: RPGdemo01_private.rc 
+	$(WINDRES) -i RPGdemo01_private.rc --input-format=rc -o RPGdemo01_private.res -O coff 
+
